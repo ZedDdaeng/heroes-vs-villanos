@@ -185,5 +185,13 @@ Permite cargar una animación antes de que Angular inicialice, evitando pantalla
 ✔ Tema claro/oscuro con variables globales
 Simplifica el mantenimiento visual y garantiza compatibilidad.
 
+## APK Release + SHA256
+
+**APK:**  
+`/android/app/release/app-release.apk`
+
+**SHA256:**  
+B03D243C23C845270DD93124C9DFF173046F62B963BA88FF09CA9106709F4ED9
+
 👨‍💻 Autores
 Proyecto desarrollado por Jhan Peñaranda y Christian Arboleda, estudiantes de Ingeniería de Sistemas, como parte del curso de Desarrollo de Aplicaciones Móviles
