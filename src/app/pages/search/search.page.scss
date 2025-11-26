@@ -1,0 +1,11 @@
+.loading, .empty {
+  text-align: center;
+  margin-top: 20px;
+  color: var(--ion-color-medium);
+}
+
+ion-item {
+  --background: #1c1c1c;
+  margin-bottom: 6px;
+  border-radius: 10px;
+}

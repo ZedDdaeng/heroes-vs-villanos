@@ -1,0 +1,37 @@
+<ion-header>
+  <ion-toolbar color="tertiary"></ion-toolbar>
+  <ion-toolbar color="tertiary">
+    <ion-buttons slot="start">
+      <ion-button routerLink="/heroes">
+        <ion-icon name="arrow-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Favoritos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <ion-grid fixed>
+    <ion-row>
+
+      <ion-col size="12" size-md="6" size-lg="4" *ngFor="let item of favoritos">
+
+        <ion-card (click)="openDetail(item.id)" class="fade-in-card" class="fade-in">
+          <img [src]="item.image" [alt]="item.name" />
+
+          <ion-card-header>
+            <ion-card-title>{{ item.name }}</ion-card-title>
+          </ion-card-header>
+
+          <ion-card-content>
+            {{ item.description }}
+          </ion-card-content>
+        </ion-card>
+
+      </ion-col>
+
+    </ion-row>
+  </ion-grid>
+
+</ion-content>

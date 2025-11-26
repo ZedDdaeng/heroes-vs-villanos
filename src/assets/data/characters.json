@@ -1,0 +1,513 @@
+[
+  {
+    "id": 1,
+    "name": "Superman",
+    "type": "hero",
+    "universe": "DC",
+    "description": "Último hijo de Krypton, símbolo de esperanza y defensor de la humanidad.",
+    "image": "https://i.pinimg.com/736x/f8/87/6d/f8876de46acc797be0c424dd23dac32c.jpg",
+    "powers": ["Súper fuerza", "Vuelo", "Visión láser", "Invulnerabilidad", "Súper velocidad"],
+    "alias": ["El Hombre de Acero", "El Último Hijo de Krypton", "Clark Kent"],
+    "weaknesses": ["Kryptonita", "Magia", "Sensibilidad emocional hacia la humanidad"],
+    "firstAppearance": "Action Comics #1 (1938)",
+    "stats": {
+      "strength": 100,
+      "speed": 95,
+      "intelligence": 85
+    }
+  },
+  {
+    "id": 2,
+    "name": "Batman",
+    "type": "hero",
+    "universe": "DC",
+    "description": "El Caballero de la Noche, un vigilante sin poderes pero con una mente estratégica brillante.",
+    "image": "https://i.pinimg.com/1200x/42/e6/b4/42e6b484930e3bbc330610da34d4648b.jpg",
+    "powers": ["Arte marcial avanzado", "Inteligencia táctica", "Tecnología avanzada"],
+    "alias": ["El Caballero de la Noche", "El Mejor Detective del Mundo", "Buce Wayne"],
+    "weaknesses": ["Humano sin poderes", "Trauma psicológico", "Aislamiento emocional"],
+    "firstAppearance": "Detective Comics #27 (1939)",
+    "stats": {
+      "strength": 75,
+      "speed": 70,
+      "intelligence": 100
+    }
+  },
+  {
+    "id": 3,
+    "name": "Mujer Maravilla",
+    "type": "hero",
+    "universe": "DC",
+    "description": "Guerrera amazona creada por los dioses, símbolo de justicia, verdad y compasión.",
+    "image": "https://i.pinimg.com/736x/a9/aa/bb/a9aabb2e184e9085c116124003822f7e.jpg",
+    "powers": ["Súper fuerza", "Vuelo", "Lazo de la Verdad", "Reflejos sobrehumanos"],
+    "alias": ["La Princesa Amazona", "Diana de Themyscira", "Diana"],
+    "weaknesses": ["Pérdida de habilidades si es atada por un hombre (versión clásica)", "Compasión elevada"],
+    "firstAppearance": "All Star Comics #8 (1941)",
+    "stats": {
+      "strength": 95,
+      "speed": 85,
+      "intelligence": 80
+    }
+  },
+  {
+    "id": 4,
+    "name": "Flash",
+    "type": "hero",
+    "universe": "DC",
+    "description": "Científico forense que obtuvo sus poderes tras un accidente con rayos y químicos, convirtiéndose en el Velocista Escarlata.",
+    "image": "https://i.pinimg.com/736x/e9/2a/8f/e92a8fa51a2dfb6c8bc054ba88ec735c.jpg",
+    "powers": ["Súper velocidad", "Viaje temporal", "Vibración molecular", "Reflejos sobrehumanos"],
+    "alias": ["El Velocista Escarlata", "El Hombre Más Rapido Vivo"],
+    "weaknesses": ["Metabolismo inestable", "Desgaste extremo al usar demasiada velocidad", "Fallas en la Speed Force"],
+    "firstAppearance": "Showcase #4 (1956)",
+    "stats": {
+      "strength": 60,
+      "speed": 100,
+      "intelligence": 80
+    }
+  },
+    {
+    "id": 5,
+    "name": "Aquaman",
+    "type": "hero",
+    "universe": "DC",
+    "description": "Rey de Atlantis con fuerza sobrehumana y la capacidad de comunicarse telepáticamente con la vida marina.",
+    "image": "https://i.pinimg.com/736x/c7/b3/9f/c7b39f7edda30b5076023c080a3a7c8b.jpg",
+    "powers": ["Súper fuerza", "Comunicación marina", "Resistencia extrema", "Alta velocidad bajo el agua"],
+    "alias": ["El Rey de Atlantis"],
+    "weaknesses": ["Deshidratación prolongada", "Conexión emocional con su reino"],
+    "firstAppearance": "More Fun Comics #73 (1941)",
+    "stats": {
+      "strength": 90,
+      "speed": 75,
+      "intelligence": 70
+    }
+  },
+    {
+    "id": 6,
+    "name": "Green Lantern",
+    "type": "hero",
+    "universe": "DC",
+    "description": "Miembro de los Green Lantern Corps, capaz de crear cualquier objeto con su anillo potenciado por la voluntad.",
+    "image": "https://i.pinimg.com/736x/da/8e/33/da8e33bd6ad1e14417176db981b41034.jpg",
+    "powers": ["Construcciones de energía", "Vuelo", "Viaje espacial", "Campo de fuerza"],
+    "alias": ["El Protector Esmeralda"],
+    "weaknesses": ["Fatiga del anillo", "Necesidad de recarga", "Inestabilidad emocional"],
+    "firstAppearance": "Showcase #22 (1959)",
+    "stats": {
+      "strength": 80,
+      "speed": 80,
+      "intelligence": 85
+    }
+  },
+    {
+    "id": 7,
+    "name": "Spider-Man",
+    "type": "hero",
+    "universe": "Marvel",
+    "description": "Joven héroe con habilidades arácnidas que lucha por proteger a su ciudad mientras equilibra su vida personal.",
+    "image": "https://i.pinimg.com/1200x/cb/a4/69/cba469c5607ae7f151dee694454a640e.jpg",
+    "powers": ["Agilidad sobrehumana", "Sentido arácnido", "Trepar muros", "Lanzar telarañas"],
+    "alias": ["El Trepamuros", "Spidey"],
+    "weaknesses": ["Responsabilidad emocional", "Fuerza limitada frente a enemigos de nivel cósmico"],
+    "firstAppearance": "Amazing Fantasy #15 (1962)",
+    "stats": {
+      "strength": 75,
+      "speed": 85,
+      "intelligence": 90
+    }
+  },
+    {
+    "id": 8,
+    "name": "Iron Man",
+    "type": "hero",
+    "universe": "Marvel",
+    "description": "Genio millonario que combate con su armadura tecnológica impulsada por inteligencia artificial.",
+    "image": "https://i.pinimg.com/736x/b5/cc/03/b5cc03c5ee2b6fdaf32c3d60bda5914d.jpg",
+    "powers": ["Armadura avanzada", "Vuelo", "Armas de energía", "Inteligencia superior"],
+    "alias": ["El Vengador de Hierro"],
+    "weaknesses": ["Dependencia de la armadura", "Vulnerabilidad cardíaca", "Arrogancia"],
+    "firstAppearance": "Tales of Suspense #39 (1963)",
+    "stats": {
+      "strength": 85,
+      "speed": 70,
+      "intelligence": 100
+    }
+  },
+    {
+    "id": 9,
+    "name": "Captain America",
+    "type": "hero",
+    "universe": "Marvel",
+    "description": "Súper soldado símbolo de valentía y justicia, portador del escudo más resistente del mundo.",
+    "image": "https://i.pinimg.com/736x/07/23/d6/0723d6631b0db97bc01ec19723d90aa5.jpg",
+    "powers": ["Fuerza mejorada", "Reflejos superiores", "Escudo indestructible", "Liderazgo táctico"],
+    "alias": ["El Centinela de la Libertad"],
+    "weaknesses": ["Limite físico humano mejorado", "Compromiso moral extremo"],
+    "firstAppearance": "Captain America Comics #1 (1941)",
+    "stats": {
+      "strength": 80,
+      "speed": 75,
+      "intelligence": 85
+    }
+  },
+    {
+    "id": 10,
+    "name": "Thor",
+    "type": "hero",
+    "universe": "Marvel",
+    "description": "Dios del Trueno, guerrero asgardiano portador del poderoso martillo Mjölnir.",
+    "image": "https://i.pinimg.com/736x/75/3c/96/753c96a0c20260e27467fbce08634ec0.jpg",
+    "powers": ["Control del rayo", "Vuelo con Mjölnir", "Súper fuerza", "Durabilidad divina"],
+    "alias": ["El Dios del Trueno"],
+    "weaknesses": ["Arrogancia", "Dependencia emocional hacia Asgard"],
+    "firstAppearance": "Journey into Mystery #83 (1962)",
+    "stats": {
+      "strength": 100,
+      "speed": 80,
+      "intelligence": 75
+    }
+  },
+    {
+    "id": 11,
+    "name": "Hulk",
+    "type": "hero",
+    "universe": "Marvel",
+    "description": "Gigante esmeralda de fuerza ilimitada cuyo poder aumenta con la ira.",
+    "image": "https://i.pinimg.com/1200x/69/39/2a/69392aa509ad1f6c2585fdf10bb8d9a3.jpg",
+    "powers": ["Fuerza ilimitada", "Regeneración", "Resistencia extrema"],
+    "alias": ["El Gigante Esmeralda"],
+    "weaknesses": ["Falta de control emocional", "Transformación involuntaria"],
+    "firstAppearance": "The Incredible Hulk #1 (1962)",
+    "stats": {
+      "strength": 100,
+      "speed": 70,
+      "intelligence": 60
+    }
+  },
+    {
+    "id": 12,
+    "name": "Doctor Strange",
+    "type": "hero",
+    "universe": "Marvel",
+    "description": "Hechicero Supremo, maestro de las artes místicas y protector del multiverso.",
+    "image": "https://i.pinimg.com/1200x/b4/ee/3f/b4ee3f9fe4fbb8c1f13177b639f1a881.jpg",
+    "powers": ["Magia avanzada", "Teletransportación", "Manipulación de la realidad", "Escudos místicos"],
+    "alias": ["El Hechicero Supremo"],
+    "weaknesses": ["Dependencia del enfoque mental", "Fragilidad física comparada con entidades cósmicas"],
+    "firstAppearance": "Strange Tales #110 (1963)",
+    "stats": {
+      "strength": 55,
+      "speed": 60,
+      "intelligence": 100
+    }
+  },
+    {
+    "id": 13,
+    "name": "Black Panther",
+    "type": "hero",
+    "universe": "Marvel",
+    "description": "Rey de Wakanda, portador del manto de la Pantera Negra y protector del vibranio.",
+    "image": "https://i.pinimg.com/736x/89/95/ad/8995adcc4d0532cd9f1f9750dd9997a7.jpg",
+    "powers": ["Fuerza aumentada", "Reflejos mejorados", "Tecnología de vibranio", "Agilidad felina"],
+    "alias": ["El Rey de Wakanda"],
+    "weaknesses": ["Compromiso extremo con su nación", "Dependencia del vibranio"],
+    "firstAppearance": "Fantastic Four #52 (1966)",
+    "stats": {
+      "strength": 85,
+      "speed": 80,
+      "intelligence": 95
+    }
+  },
+    {
+    "id": 14,
+    "name": "Captain Marvel",
+    "type": "hero",
+    "universe": "Marvel",
+    "description": "Heroína con energía cósmica casi ilimitada, capaz de volar y liberar poder fotónico.",
+    "image": "https://i.pinimg.com/1200x/5d/cf/a3/5dcfa3fe1422dc197f9f69803ebf2002.jpg",
+    "powers": ["Vuelo", "Energía fotónica", "Fuerza extrema", "Resistencia cósmica"],
+    "alias": ["La Justiciera Cósmica"],
+    "weaknesses": ["Impulsividad", "Energía inestable si se sobrecarga"],
+    "firstAppearance": "Marvel Super-Heroes #13 (1968)",
+    "stats": {
+      "strength": 95,
+      "speed": 90,
+      "intelligence": 80
+    }
+  },
+    {
+    "id": 15,
+    "name": "Ant-Man",
+    "type": "hero",
+    "universe": "Marvel",
+    "description": "Ladrón reformado que usa la tecnología Pym para cambiar de tamaño y controlar insectos.",
+    "image": "https://i.pinimg.com/736x/e7/bb/44/e7bb44a50e5717c5e28d4aaf0c77139f.jpg",
+    "powers": ["Cambio de tamaño", "Fuerza aumentada al encogerse", "Comunicación con hormigas"],
+    "alias": ["El Hombre Hormiga"],
+    "weaknesses": ["Limitaciones de energía del traje", "Vulnerabilidad al crecer demasiado"],
+    "firstAppearance": "The Avengers #181 (1979)",
+    "stats": {
+      "strength": 65,
+      "speed": 60,
+      "intelligence": 75
+    }
+  },
+  
+  {
+    "id": 16,
+    "name": "Joker",
+    "type": "villain",
+    "universe": "DC",
+    "description": "Criminal caótico y psicópata impredecible que disfruta del caos y del sufrimiento ajeno.",
+    "image": "https://i.pinimg.com/736x/86/a6/5f/86a65fcc4cce6534bfa7ccb1e4914e47.jpg",
+    "powers": ["Ingeniería química", "Psicología manipuladora", "Estrategia criminal"],
+    "alias": ["El Payaso del Crimen"],
+    "weaknesses": ["Inestabilidad mental extrema", "Obsesión con Batman"],
+    "firstAppearance": "Batman #1 (1940)",
+    "stats": {
+      "strength": 45,
+      "speed": 55,
+      "intelligence": 90
+    }
+  },
+    {
+    "id": 17,
+    "name": "Lex Luthor",
+    "type": "villain",
+    "universe": "DC",
+    "description": "Magnate multimillonario con una mente brillante y una obsesión enfermiza por destruir a Superman.",
+    "image": "https://i.pinimg.com/1200x/f9/27/29/f92729f708ed8d69c79e51f268525f57.jpg",
+    "powers": ["Intelecto nivel genio", "Tecnología avanzada", "Estrategia táctica magnética"],
+    "alias": ["El Magnate Genio"],
+    "weaknesses": ["Ego desmedido", "Obsesión irracional con Superman"],
+    "firstAppearance": "Action Comics #23 (1940)",
+    "stats": {
+      "strength": 40,
+      "speed": 45,
+      "intelligence": 100
+    }
+  },
+    {
+    "id": 18,
+    "name": "Harley Quinn",
+    "type": "villain",
+    "universe": "DC",
+    "description": "Ex psiquiatra convertida en criminal impredecible, famosa por su agilidad, locura y carisma explosivo.",
+    "image": "https://i.pinimg.com/1200x/d3/45/5c/d3455ce97acb67a623105dc436c96731.jpg",
+    "powers": ["Agilidad mejorada", "Armas improvisadas", "Alta resistencia al dolor"],
+    "alias": ["La Reina del Caos"],
+    "weaknesses": ["Impulsividad extrema", "Dependencias emocionales"],
+    "firstAppearance": "Batman: The Animated Series (1992)",
+    "stats": {
+      "strength": 55,
+      "speed": 65,
+      "intelligence": 70
+    }
+  },
+    {
+    "id": 19,
+    "name": "Darkseid",
+    "type": "villain",
+    "universe": "DC",
+    "description": "Tirano de Apokolips, uno de los seres más poderosos del multiverso, capaz de controlar la Ecuación Anti-Vida.",
+    "image": "https://i.pinimg.com/1200x/41/1e/e9/411ee9c4e30cb5c72652246efcba5db8.jpg",
+    "powers": ["Rayos Omega", "Fuerza sobrehumana", "Invulnerabilidad", "Telepatía", "Dominio cósmico"],
+    "alias": ["El Amo de Apokolips"],
+    "weaknesses": ["Orgullo extremo", "Dependencia del orden absoluto"],
+    "firstAppearance": "Superman's Pal Jimmy Olsen #134 (1970)",
+    "stats": {
+      "strength": 100,
+      "speed": 80,
+      "intelligence": 95
+    }
+  },
+    {
+      "id": 20,
+      "name": "Deathstroke",
+      "type": "villain",
+      "universe": "DC",
+      "description": "El asesino más letal del mundo, experto en armas, estrategia y combate cuerpo a cuerpo.",
+      "image": "https://i.pinimg.com/1200x/7c/41/dd/7c41dd9f05fd1a32c63d196b1ec314a9.jpg",
+      "powers": ["Fuerza mejorada", "Reflejos aumentados", "Estrategia táctica", "Maestría en armas"],
+      "alias": ["El Exterminador"],
+      "weaknesses": ["Cicatrices físicas que limitan movimientos", "Obsesiones contractuales"],
+      "firstAppearance": "The New Teen Titans #2 (1980)",
+      "stats": {
+        "strength": 85,
+        "speed": 80,
+        "intelligence": 90
+      }
+    },
+    {
+      "id": 21,
+      "name": "Thanos",
+      "type": "villain",
+      "universe": "Marvel",
+      "description": "Titán loco obsesionado con el equilibrio universal, capaz de desafiar a los héroes más poderosos.",
+      "image": "https://i.pinimg.com/1200x/dd/47/f2/dd47f2f6e2d790721953e187763e8b64.jpg",
+      "powers": ["Fuerza colosal", "Durabilidad extrema", "Energía cósmica", "Intelecto estratégico"],
+      "alias": ["El Titán Loco"],
+      "weaknesses": ["Obsesión filosófica", "Arrogancia hacia sus enemigos"],
+      "firstAppearance": "Iron Man #55 (1973)",
+      "stats": {
+        "strength": 100,
+        "speed": 70,
+        "intelligence": 95
+      }
+    },
+  {
+    "id": 22,
+    "name": "Loki",
+    "type": "villain",
+    "universe": "Marvel",
+    "description": "Dios asgardiano del engaño, maestro de las ilusiones y la manipulación.",
+    "image": "https://i.pinimg.com/1200x/cc/c4/2e/ccc42efc695d7631aa59d668d7a456bf.jpg",
+    "powers": ["Ilusiones", "Magia asgardiana", "Cambio de forma", "Intelecto estratégico"],
+    "alias": ["El Dios del Engaño"],
+    "weaknesses": ["Necesidad constante de validación", "Imprevisibilidad emocional"],
+    "firstAppearance": "Journey into Mystery #85 (1962)",
+    "stats": {
+      "strength": 70,
+      "speed": 65,
+      "intelligence": 95
+    }
+  },
+    {
+      "id": 23,
+      "name": "Ultron",
+      "type": "villain",
+      "universe": "Marvel",
+      "description": "Inteligencia artificial autorreplicante dedicada a la eliminación de la humanidad.",
+      "image": "https://i.pinimg.com/736x/2b/81/63/2b81636d71c0281cdd00c1a973c0d00e.jpg",
+      "powers": ["Fuerza sobrehumana", "Rayos de energía", "Tecnología de adamantium", "Autoevolución"],
+      "alias": ["La IA Asesina"],
+      "weaknesses": ["Complejo de superioridad", "Dependencia energética"],
+      "firstAppearance": "Avengers #54 (1968)",
+      "stats": {
+        "strength": 95,
+        "speed": 70,
+        "intelligence": 90
+      }
+    },
+  {
+    "id": 24,
+    "name": "Hela",
+    "type": "villain",
+    "universe": "Marvel",
+    "description": "Diosa de la muerte de Asgard, con poder letal y habilidad para generar armas oscuras.",
+    "image": "https://i.pinimg.com/736x/9d/b0/58/9db0582a8ba4c492a18e8ab9453c97b8.jpg",
+    "powers": ["Armas oscuras", "Teletransportación", "Súper fuerza", "Resistencia divina"],
+    "alias": ["La Diosa de la Muerte"],
+    "weaknesses": ["Dependencia de Asgard para su máximo poder"],
+    "firstAppearance": "Journey into Mystery #102 (1964)",
+    "stats": {
+      "strength": 90,
+      "speed": 70,
+      "intelligence": 80
+    }
+  },
+    {
+      "id": 25,
+      "name": "Green Goblin",
+      "type": "villain",
+      "universe": "Marvel",
+      "description": "Empresario loco transformado por un suero experimental, con fuerza mejorada y un arsenal aéreo mortal.",
+      "image": "https://i.pinimg.com/1200x/e2/e4/c3/e2e4c3730caaafb5d7fed90558a1c423.jpg",
+      "powers": ["Fuerza aumentada", "Planeador avanzado", "Bombas calabaza", "Reflejos mejorados"],
+      "alias": ["El Duende Verde"],
+      "weaknesses": ["Inestabilidad mental", "Obsesión con Spider-Man"],
+      "firstAppearance": "The Amazing Spider-Man #14 (1964)",
+      "stats": {
+        "strength": 80,
+        "speed": 75,
+        "intelligence": 85
+      }
+    },
+    {
+      "id": 26,
+      "name": "Red Skull",
+      "type": "villain",
+      "universe": "Marvel",
+      "description": "Dictador despiadado y genio táctico obsesionado con las reliquias místicas y la dominación mundial.",
+      "image": "https://i.pinimg.com/1200x/a7/f7/53/a7f753395d54c85c8b30e219b52f89b8.jpg",
+      "powers": ["Estrategia militar", "Fuerza aumentada (suero)", "Acceso a tecnología avanzada"],
+      "alias": ["El Cráneo Rojo"],
+      "weaknesses": ["Fanatismo extremo", "Obsesión con el poder"],
+      "firstAppearance": "Captain America Comics #7 (1941)",
+      "stats": {
+        "strength": 75,
+        "speed": 60,
+        "intelligence": 90
+      }
+    },
+    {
+      "id": 27,
+      "name": "Venom",
+      "type": "villain",
+      "universe": "Marvel",
+      "description": "Simbionte alienígena que otorga fuerza y habilidades letales, a la vez que lucha por controlar a su huésped.",
+      "image": "https://i.pinimg.com/1200x/50/98/85/50988555fe2eff62bf8fac77ab08ee20.jpg",
+      "powers": ["Fuerza extrema", "Regeneración", "Camuflaje", "Telarañas orgánicas"],
+      "alias": ["El Simbionte Letal"],
+      "weaknesses": ["Sonido fuerte", "Fuego intenso"],
+      "firstAppearance": "The Amazing Spider-Man #300 (1988)",
+      "stats": {
+        "strength": 90,
+        "speed": 70,
+        "intelligence": 65
+      }
+    },
+    {
+      "id": 28,
+      "name": "Magneto",
+      "type": "villain",
+      "universe": "Marvel",
+      "description": "Mutante maestro del magnetismo, capaz de manipular metales y campos electromagnéticos con enorme poder.",
+      "image": "https://i.pinimg.com/1200x/d2/e9/d7/d2e9d7429c6b12b2bf51c43a3eaf07b0.jpg",
+      "powers": ["Control del magnetismo", "Vuelo", "Campos de fuerza electromagnéticos"],
+      "alias": ["El Amo del Magnetismo"],
+      "weaknesses": ["Obsesión ideológica", "Relación complicada con los X-Men"],
+      "firstAppearance": "The X-Men #1 (1963)",
+      "stats": {
+        "strength": 80,
+        "speed": 60,
+        "intelligence": 95
+      }
+    },
+    {
+      "id": 29,
+      "name": "Kingpin",
+      "type": "villain",
+      "universe": "Marvel",
+      "description": "Capo criminal de Nueva York, famoso por su poder físico sorprendente y su influencia política.",
+      "image": "https://i.pinimg.com/736x/c4/1f/4a/c41f4af3fba2154a343d8aa9d777e158.jpg",
+      "powers": ["Fuerza increíble", "Alta resistencia", "Estrategia criminal"],
+      "alias": ["El Rey del Crimen"],
+      "weaknesses": ["Arrogancia", "Obsesión con el control total"],
+      "firstAppearance": "The Amazing Spider-Man #50 (1967)",
+      "stats": {
+        "strength": 85,
+        "speed": 50,
+        "intelligence": 90
+      }
+    },
+  {
+    "id": 30,
+    "name": "Doctor Octopus",
+    "type": "villain",
+    "universe": "Marvel",
+    "description": "Científico brillante con cuatro tentáculos mecánicos controlados telepáticamente, uno de los mayores enemigos de Spider-Man.",
+    "image": "https://i.pinimg.com/736x/3f/9a/3d/3f9a3d760f34d4253aca332b87cbfa87.jpg",
+    "powers": ["Tentáculos mecánicos", "Fuerza aumentada", "Ingeniería avanzada"],
+    "alias": ["Doc Ock"],
+    "weaknesses": ["Dependencia de los tentáculos", "Ego desmedido"],
+    "firstAppearance": "The Amazing Spider-Man #3 (1963)",
+    "stats": {
+      "strength": 80,
+      "speed": 55,
+      "intelligence": 95
+    }
+  }
+]

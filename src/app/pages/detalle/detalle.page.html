@@ -1,0 +1,64 @@
+<ion-content *ngIf="character">
+
+  <img class="detalle-img" [src]="character.image" />
+
+  <div class="detalle-container">
+    <h1 class="char-name">{{ character.name }}</h1>
+
+    <div class="tags-row">
+      <span class="tag type-tag" [ngClass]="character.type">
+        {{ character.type | uppercase }}
+      </span>
+      <span class="tag universe-tag" [ngClass]="character.universe.toLowerCase()">
+        {{ character.universe | uppercase }}
+      </span>
+    </div>
+
+    <p class="descripcion">{{ character.description }}</p>
+
+    <hr class="separator"/>
+
+    <h3 class="powers-title">Poderes</h3>
+    <ul class="powers-list">
+      <li *ngFor="let power of character.powers">
+        <ion-icon name="flash-outline"></ion-icon>
+        {{ power }}
+      </li>
+    </ul>
+
+    <h3 class="powers-title">Debilidades</h3>
+    <ul class="powers-list">
+      <li *ngFor="let w of character.weaknesses">
+        <ion-icon name="heart-dislike-outline"></ion-icon>
+        {{ w }}
+      </li>
+    </ul>
+
+    <h3 class="powers-title">Primera aparición</h3>
+    <p class="aparicion">{{ character.firstAppearance }}</p>
+
+    <h3 class="powers-title">Métricas</h3>
+
+    <div class="stat">
+      <label>Fuerza</label>
+      <ion-progress-bar [value]="character.stats.strength / 100"></ion-progress-bar>
+    </div>
+
+    <div class="stat">
+      <label>Velocidad</label>
+      <ion-progress-bar [value]="character.stats.speed / 100"></ion-progress-bar>
+    </div>
+
+    <div class="stat">
+      <label>Inteligencia</label>
+      <ion-progress-bar [value]="character.stats.intelligence / 100"></ion-progress-bar>
+    </div>
+
+    <ion-button expand="block" color="tertiary" (click)="shareCharacter()">
+      <ion-icon name="share-outline" slot="start"></ion-icon>
+      Compartir
+    </ion-button>
+
+  </div>
+
+</ion-content>

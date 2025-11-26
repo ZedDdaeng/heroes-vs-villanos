@@ -1,0 +1,103 @@
+<ion-header>
+  <ion-toolbar color="danger"></ion-toolbar>
+  <ion-toolbar color="danger">
+    <ion-title>App Heroes VS Villanos</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="toggleTheme()">
+        <ion-icon 
+          [name]="themeService.getTheme() === 'dark' ? 'sunny' : 'moon'">
+        </ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+
+  <ion-toolbar class="search-bar-toolbar">
+    <ion-searchbar
+      placeholder="Buscar villano..."
+      [(ngModel)]="searchTerm"
+      (ionInput)="onSearchChange()"
+      showClearButton="always">
+    </ion-searchbar>
+  </ion-toolbar>
+
+  <div class="filter-toggle">
+    <ion-chip (click)="toggleFilters()">
+      <ion-icon name="options-outline"></ion-icon>
+      <ion-label>Filtros</ion-label>
+    </ion-chip>
+  </div>
+
+  <div class="filter-panel" [class.open]="filtersOpen">
+
+    <div class="filter-section">
+      <p class="filter-title">Universo</p>
+      <div class="chip-row">
+        <ion-chip [outline]="universeFilter !== 'all'" (click)="applyFilter('universe', 'all')"><ion-label>Todos</ion-label></ion-chip>
+        <ion-chip [outline]="universeFilter !== 'marvel'" (click)="applyFilter('universe', 'marvel')"><ion-label>Marvel</ion-label></ion-chip>
+        <ion-chip [outline]="universeFilter !== 'dc'" (click)="applyFilter('universe', 'dc')"><ion-label>DC</ion-label></ion-chip>
+      </div>
+    </div>
+
+    <div class="filter-section">
+      <p class="filter-title">Poder</p>
+      <div class="chip-row">
+        <ion-chip [outline]="powerFilter !== 'all'" (click)="applyFilter('power','all')"><ion-label>Todos</ion-label></ion-chip>
+        <ion-chip [outline]="powerFilter !== 'fuerza'" (click)="applyFilter('power','fuerza')"><ion-label>Fuerza</ion-label></ion-chip>
+        <ion-chip [outline]="powerFilter !== 'vuelo'" (click)="applyFilter('power','vuelo')"><ion-label>Vuelo</ion-label></ion-chip>
+        <ion-chip [outline]="powerFilter !== 'magia'" (click)="applyFilter('power','magia')"><ion-label>Magia</ion-label></ion-chip>
+      </div>
+    </div>
+
+    <div class="filter-section">
+      <p class="filter-title">Ordenar por</p>
+      <div class="chip-row">
+        <ion-chip [outline]="sortOption !== 'name-asc'" (click)="applyFilter('sort','name-asc')"><ion-label>A → Z</ion-label></ion-chip>
+        <ion-chip [outline]="sortOption !== 'name-desc'" (click)="applyFilter('sort','name-desc')"><ion-label>Z → A</ion-label></ion-chip>
+        <ion-chip [outline]="sortOption !== 'power-desc'" color="warning" (click)="applyFilter('sort','power-desc')"><ion-label>Poder ↑</ion-label></ion-chip>
+      </div>
+    </div>
+  </div>
+</ion-header>
+
+<ion-content>
+
+  <ion-grid fixed>
+    <ion-row>
+      <ion-col size="12" size-md="6" size-lg="4" *ngFor="let villano of filteredVillains">
+
+        <ion-card (click)="openDetail(villano.id)" class="fade-in-card fade-in">
+
+          <ion-button fill="clear" class="fav-btn" (click)="toggleFav($event, villano.id)">
+            <ion-icon [name]="isFavMap[villano.id] ? 'heart' : 'heart-outline'"></ion-icon>
+          </ion-button>
+
+          <img [src]="villano.image" [alt]="villano.name" />
+
+          <ion-card-header>
+            <ion-card-title>{{ villano.name }}</ion-card-title>
+          </ion-card-header>
+
+          <ion-card-content>
+            {{ villano.description }}
+          </ion-card-content>
+
+        </ion-card>
+
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <ion-infinite-scroll (ionInfinite)="loadMoreVillains($event)">
+    <ion-infinite-scroll-content 
+      loadingSpinner="dots"
+      loadingText="Cargando más villanos...">
+    </ion-infinite-scroll-content>
+  </ion-infinite-scroll>
+
+  <ion-fab vertical="bottom" horizontal="end" slot="fixed">
+    <ion-fab-button color="tertiary" routerLink="/favoritos">
+      <ion-icon name="heart"></ion-icon>
+    </ion-fab-button>
+  </ion-fab>
+
+</ion-content>

@@ -1,0 +1,21 @@
+
+ion-tab-button.villains-tab {
+  --color: #888;
+  --color-selected: var(--villains-red);
+  transition: color 0.2s ease;
+}
+
+ion-tab-button.villains-tab:hover {
+  color: var(--villains-red) !important;
+}
+
+ion-tab-button.villains-tab:hover ion-icon,
+ion-tab-button.villains-tab:hover ion-label {
+  color: var(--villains-red) !important;
+}
+
+ion-tab-button.villains-tab.tab-selected,
+ion-tab-button.villains-tab.tab-selected ion-icon,
+ion-tab-button.villains-tab.tab-selected ion-label {
+  color: var(--villains-red) !important;
+}

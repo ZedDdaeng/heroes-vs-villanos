@@ -1,0 +1,186 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Put style rules here that you want to apply globally. These styles are for
+ * the entire app and not just one component. Additionally, this file can be
+ * used as an entry point to import other CSS/Sass files to be included in the
+ * output CSS.
+ * For more information on global stylesheets, visit the documentation:
+ * https://ionicframework.com/docs/layout/global-stylesheets
+ */
+
+/* Core CSS required for Ionic components to work properly */
+@import "@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+/**
+ * Ionic Dark Mode
+ * -----------------------------------------------------
+ * For more info, please see:
+ * https://ionicframework.com/docs/theming/dark-mode
+ */
+
+/* @import "@ionic/angular/css/palettes/dark.always.css"; */
+/* @import "@ionic/angular/css/palettes/dark.class.css"; */
+@import "@ionic/angular/css/palettes/dark.system.css";
+
+ion-fab-button {
+  --background: #6c63ff;
+  --border-radius: 20px;
+}
+
+ion-toolbar {
+  --background: #6c63ff;
+  --color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.fade-in {
+  animation: fadeIn .4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+:root.light {
+  --ion-background-color: #ffffff;
+  --ion-text-color: #000000;
+
+  --card-bg: #f2f2f2;
+  --card-text-color: #000000;
+
+  --modal-bg: #ffffff;
+  --modal-text: #000000;
+
+  --chip-bg: #e5e5e5;
+  --chip-text: #000000;
+
+  --filter-panel-bg: #ffffff;
+  --filter-title-color: #444;
+  --filter-chip-text: #000000;
+  --filter-chip-outline: rgba(0,0,0,0.25);
+  --filter-toggle-bg: #e5e5e5;
+  --filter-toggle-text: #000;
+}
+
+:root.dark {
+  --ion-background-color: #111111;
+  --ion-text-color: #ffffff;
+
+  --card-bg: #1a1a1a;
+  --card-text-color: #ffffff;
+
+  --modal-bg: #111111;
+  --modal-text: #ffffff;
+
+  --chip-bg: #222222;
+  --chip-text: #ffffff;
+
+  --filter-panel-bg: #111111;
+  --filter-title-color: #cccccc;
+  --filter-chip-text: #ffffff;
+  --filter-chip-outline: rgba(255,255,255,0.25);
+  --filter-toggle-bg: #222222;
+  --filter-toggle-text: #fff;
+}
+
+html, body, ion-app, ion-content {
+  background: var(--ion-background-color) !important;
+  color: var(--ion-text-color) !important;
+}
+
+ion-card {
+  background: var(--card-bg) !important;
+  color: var(--card-text-color) !important;
+}
+
+ion-card-title, 
+ion-card-content {
+  color: var(--card-text-color) !important;
+}
+
+ion-chip {
+  --background: var(--chip-bg) !important;
+  --color: var(--chip-text) !important;
+}
+
+ion-modal {
+  --background: var(--modal-bg) !important;
+  color: var(--modal-text) !important;
+}
+
+ion-modal ion-content {
+  --background: var(--modal-bg) !important;
+  color: var(--modal-text) !important;
+}
+
+ion-toolbar {
+  --background: var(--ion-background-color) !important;
+  --color: var(--ion-text-color) !important;
+}
+
+:root {
+  --villains-red: #c44343;
+}
+
+#epic-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  
+  background: linear-gradient(135deg, rgb(29, 29, 29) 50%, rgb(36, 36, 36) 50%);
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  animation: splash-fade-out 1.4s ease forwards;
+  animation-delay: 1.8s;
+}
+
+.splash-title {
+  position: relative;
+  font-size: 34px;
+  font-weight: 900;
+  color: white;
+  text-align: center;
+  text-transform: uppercase;
+  animation: title-pop 0.8s ease forwards;
+  opacity: 0;
+  letter-spacing: 2px;
+}
+
+.splash-title span {
+  color: yellow;
+}
+
+@keyframes pulse {
+  0% { transform: scale(0.92); opacity: 0.7; }
+  50% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(0.92); opacity: 0.7; }
+}
+
+@keyframes title-pop {
+  0% { opacity: 0; transform: translateY(20px) scale(0.8); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes splash-fade-out {
+  0% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}

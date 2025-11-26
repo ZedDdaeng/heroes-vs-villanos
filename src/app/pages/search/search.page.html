@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Buscar</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <ion-searchbar
+    debounce="300"
+    placeholder="Buscar por nombre o alias..."
+    (ionInput)="onSearchChange($event)">
+  </ion-searchbar>
+
+  <div *ngIf="loading" class="loading">
+    <ion-spinner name="crescent"></ion-spinner>
+  </div>
+
+  <ion-list *ngIf="results.length > 0">
+    <ion-item *ngFor="let c of results" (click)="openDetail(c.id)">
+      <ion-avatar slot="start">
+        <img [src]="c.image" />
+      </ion-avatar>
+
+      <ion-label>
+        <h2>{{ c.name }}</h2>
+        <p>{{ c.alias.join(', ') }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+
+  <div *ngIf="!loading && results.length === 0 && query !== ''" class="empty">
+    <p>No se encontraron resultados.</p>
+  </div>
+
+</ion-content>
